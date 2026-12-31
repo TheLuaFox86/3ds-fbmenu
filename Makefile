@@ -42,9 +42,9 @@ GRAPHICS	:=	gfx
 ROMFS		:=	romfs
 GFXBUILD	:=	$(ROMFS)/gfx
 
-APP_TITLE		:=	Homebrew Menu $(VERSTRING)
-APP_DESCRIPTION	:=	Nintendo 3DS Homebrew Launcher
-APP_AUTHOR		:=	hbmenu team
+APP_TITLE		:=	FoxBrew Launcher $(VERSTRING)
+APP_DESCRIPTION	:=	Nintendo 3DS FoxBrew Launcher
+APP_AUTHOR		:=	hbmenu team And FoxBrew Studios
 
 #---------------------------------------------------------------------------------
 # options for code generation
